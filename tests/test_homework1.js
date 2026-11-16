@@ -16,10 +16,14 @@ const picker = elements['fork-picker'];
 picker.options = [{}];
 Object.defineProperty(picker, 'length', { set(length) { this.options.length = length; } });
 picker.add = option => picker.options.push(option);
-vm.runInNewContext(fs.readFileSync(`${__dirname}/../assets/js/homework1.js`, 'utf8'), {
+const replaced = [];
+const ctx = {
+  location: { hash: '#%E0%A4', pathname: '/hw.html', search: '?source=course' },
+  history: { replaceState(...args) { replaced.push(args[2]); } },
   document: { getElementById: id => elements[id], querySelectorAll: () => rows },
   Option: function(textContent, value) { Object.assign(this, { textContent, value }); }
-});
+};
+vm.runInNewContext(fs.readFileSync(`${__dirname}/../assets/js/homework1.js`, 'utf8'), ctx);
 assert.equal(picker.options.length, 4);
 elements.prefix.value = ' AL ';
 elements.prefix.listeners.input();
@@ -36,4 +40,12 @@ elements.prefix.listeners.input();
 assert.equal(picker.disabled, true);
 assert.equal(elements.selected.hidden, true);
 assert.equal(elements.matches.textContent, '0 matching / 3 total forks');
+elements.prefix.value = 'bo';
+elements.prefix.listeners.input();
+elements.prefix.listeners.keydown({ key: 'Enter' });
+assert.equal(ctx.location.href, 'https://github.com/Bob/minirubik');
+assert.equal(replaced.at(-1), '/hw.html?source=course#bo');
+elements.prefix.value = '';
+elements.prefix.listeners.input();
+assert.equal(replaced.at(-1), '/hw.html?source=course');
 console.log('homework1 picker checks passed');
