@@ -1,8 +1,11 @@
 #!/usr/bin/env bash
-# Refresh every minirubik fork and publish through the existing Pages workflow.
+# Refresh every fork of REPO (default minirubik) and publish through the existing Pages workflow.
 # Requires authenticated gh, jq, python3, and git. --update-only skips publishing.
+# REPO, DATA, and TITLE let wrapper scripts (homework2.sh) reuse this for other repositories.
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+REPO=${REPO:-sysprog21/minirubik} DATA=${DATA:-homework1} TITLE=${TITLE:-Update homework 1 fork list}
+export REPO
 
 if [[ $# -gt 1 || (${1:-} != '' && ${1:-} != --update-only) ]]; then
     echo "Usage: $0 [--update-only]" >&2
@@ -16,10 +19,10 @@ if [[ ${1:-} != --update-only ]]; then
 fi
 
 mkdir -p _data
-tmp=$(mktemp _data/homework1.json.XXXXXX)
+tmp=$(mktemp "_data/$DATA.json".XXXXXX)
 trap 'rm -f "$tmp"' EXIT
 gh api --hostname github.com --paginate --slurp \
-    'repos/sysprog21/minirubik/forks?per_page=100&sort=oldest' |
+    "repos/$REPO/forks?per_page=100&sort=oldest" |
     jq -e --arg updated_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" '
         if type == "array" and all(.[]; type == "array") then .
         else error("Invalid paginated response") end |
@@ -33,6 +36,7 @@ gh api --hostname github.com --paginate --slurp \
         else error("Invalid fork metadata") end' > "$tmp"
 python3 - "$tmp" <<'PY'
 import json
+import os
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import subprocess
@@ -44,16 +48,17 @@ def api(endpoint, paginate=False):
         args += ['--paginate', '--slurp']
     return json.loads(subprocess.check_output(args, text=True))
 
+repo = os.environ['REPO']
 path = Path(sys.argv[1])
 data = json.loads(path.read_text())
-base = api('repos/sysprog21/minirubik/commits/main')['sha']
+base = api(f'repos/{repo}/commits/main')['sha']
 data['upstream_sha'] = base
 def branch_shas(fork):
     pages = api(f"repos/{fork['repository']}/branches?per_page=100", paginate=True)
     return {branch['commit']['sha'] for page in pages for branch in page}
 
 def has_updates(sha):
-    comparison = api(f'repos/sysprog21/minirubik/compare/{base}...{sha}?per_page=1')
+    comparison = api(f'repos/{repo}/compare/{base}...{sha}?per_page=1')
     return comparison['ahead_by'] > 0
 
 with ThreadPoolExecutor(max_workers=8) as pool:
@@ -68,11 +73,11 @@ for fork, shas in zip(data['forks'], branches):
 path.write_text(json.dumps(data, indent=2) + '\n')
 PY
 chmod 644 "$tmp"
-mv "$tmp" _data/homework1.json
+mv "$tmp" "_data/$DATA.json"
 
 if [[ ${1:-} != --update-only ]]; then
-    git add -- _data/homework1.json
-    git commit -m 'Update homework 1 fork list'
+    git add -- "_data/$DATA.json"
+    git commit -m "$TITLE"
     git push origin main
-    echo 'Pages deployment triggered: https://sysprog21.github.io/arch/homework1.html'
+    echo "Pages deployment triggered: https://sysprog21.github.io/arch/$DATA.html"
 fi

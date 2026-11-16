@@ -1,0 +1,50 @@
+---
+permalink: /homework2.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homework 2 — arch2026-progs forks</title>
+  <style>
+    body { font: 1rem/1.6 system-ui, sans-serif; max-width: 70rem; margin: auto; padding: 1.5rem; color: #202020; }
+    a { color: #0759a4; }
+    input, select { font: inherit; padding: .5rem; width: 100%; box-sizing: border-box; margin-bottom: 1rem; }
+    .table-wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { padding: .5rem; border-bottom: 1px solid #ddd; text-align: left; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <nav><a href="{{ '/' | relative_url }}">Course home</a> · <a href="https://github.com/sysprog21/arch2026-progs">arch2026-progs</a></nav>
+  <h1>Homework 2: Browse and select forks</h1>
+  <p>Enter the first letters of a GitHub username, then select a fork. Matching is case-insensitive; the table uses the same filter.</p>
+  <p><strong>*</strong> marks a repository whose main or another branch has commits not present in upstream main. Repositories that are only behind upstream are not marked.</p>
+  <p>Last updated: <time>{{ site.data.homework2.updated_at | escape }}</time> (UTC)</p>
+  <label for="prefix">GitHub username prefix</label>
+  <input id="prefix" type="search" placeholder="e.g. js" autocomplete="off" spellcheck="false" aria-controls="fork-picker fork-list">
+  <label for="fork-picker">Select a fork</label>
+  <select id="fork-picker"><option value="">Choose a username / repository</option></select>
+  <p id="matches" role="status" aria-live="polite"></p>
+  <p><a id="selected" hidden>Open selected fork</a></p>
+  <noscript>Enable JavaScript to filter by username, or browse the full list below.</noscript>
+  <div class="table-wrap">
+    <table>
+      <caption>arch2026-progs forks</caption>
+      <thead><tr><th scope="col">Username</th><th scope="col">Repository</th><th scope="col">Last push (UTC)</th></tr></thead>
+      <tbody id="fork-list">
+        {% for fork in site.data.homework2.forks %}
+        <tr data-owner="{{ fork.owner | escape }}">
+          <td>{{ fork.owner | escape }}</td>
+          <td><a href="{{ fork.url | escape }}">{{ fork.repository | escape }}{% if fork.has_updates %} *{% endif %}</a></td>
+          <td>{{ fork.pushed_at | default: '—' | escape }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <script src="{{ '/assets/js/homework1.js' | relative_url }}" defer></script>
+</body>
+</html>

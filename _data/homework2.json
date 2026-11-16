@@ -1,0 +1,685 @@
+{
+  "updated_at": "2026-11-16T21:05:53Z",
+  "forks": [
+    {
+      "owner": "0111jyh",
+      "repository": "0111jyh/arch2026-progs",
+      "url": "https://github.com/0111jyh/arch2026-progs",
+      "pushed_at": "2026-11-13T09:19:39Z",
+      "has_updates": true
+    },
+    {
+      "owner": "2004Hong",
+      "repository": "2004Hong/arch2026-progs",
+      "url": "https://github.com/2004Hong/arch2026-progs",
+      "pushed_at": "2026-11-15T13:58:35Z",
+      "has_updates": true
+    },
+    {
+      "owner": "a12355765",
+      "repository": "a12355765/arch2026-progs",
+      "url": "https://github.com/a12355765/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "ahhhh71828",
+      "repository": "ahhhh71828/arch2026-progs",
+      "url": "https://github.com/ahhhh71828/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "allen-0416",
+      "repository": "allen-0416/arch2026-progs",
+      "url": "https://github.com/allen-0416/arch2026-progs",
+      "pushed_at": "2026-11-13T06:55:33Z",
+      "has_updates": true
+    },
+    {
+      "owner": "ascodeasice",
+      "repository": "ascodeasice/arch2026-progs",
+      "url": "https://github.com/ascodeasice/arch2026-progs",
+      "pushed_at": "2026-11-14T14:15:58Z",
+      "has_updates": true
+    },
+    {
+      "owner": "bangyou0912",
+      "repository": "bangyou0912/arch2026-progs",
+      "url": "https://github.com/bangyou0912/arch2026-progs",
+      "pushed_at": "2026-11-09T13:57:59Z",
+      "has_updates": true
+    },
+    {
+      "owner": "baozilla0326",
+      "repository": "baozilla0326/arch2026-progs",
+      "url": "https://github.com/baozilla0326/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "bbblueibb",
+      "repository": "bbblueibb/arch2026-progs",
+      "url": "https://github.com/bbblueibb/arch2026-progs",
+      "pushed_at": "2026-11-02T14:39:29Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Bigtooth123",
+      "repository": "Bigtooth123/arch2026-progs",
+      "url": "https://github.com/Bigtooth123/arch2026-progs",
+      "pushed_at": "2026-11-10T05:51:39Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Billy0232337",
+      "repository": "Billy0232337/arch2026-progs",
+      "url": "https://github.com/Billy0232337/arch2026-progs",
+      "pushed_at": "2026-11-15T17:47:40Z",
+      "has_updates": true
+    },
+    {
+      "owner": "BOBOGUAGUA428",
+      "repository": "BOBOGUAGUA428/arch2026-progs",
+      "url": "https://github.com/BOBOGUAGUA428/arch2026-progs",
+      "pushed_at": "2026-11-15T02:58:45Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Caseylu2000",
+      "repository": "Caseylu2000/arch2026-progs",
+      "url": "https://github.com/Caseylu2000/arch2026-progs",
+      "pushed_at": "2026-11-16T07:09:14Z",
+      "has_updates": true
+    },
+    {
+      "owner": "CharlieZhangXY",
+      "repository": "CharlieZhangXY/arch2026-progs",
+      "url": "https://github.com/CharlieZhangXY/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "CHEN-YOU-0331",
+      "repository": "CHEN-YOU-0331/arch2026-progs",
+      "url": "https://github.com/CHEN-YOU-0331/arch2026-progs",
+      "pushed_at": "2026-11-12T08:21:31Z",
+      "has_updates": true
+    },
+    {
+      "owner": "chenIsAvailable",
+      "repository": "chenIsAvailable/arch2026-progs",
+      "url": "https://github.com/chenIsAvailable/arch2026-progs",
+      "pushed_at": "2026-11-13T15:28:15Z",
+      "has_updates": true
+    },
+    {
+      "owner": "chenyu50",
+      "repository": "chenyu50/arch2026-progs",
+      "url": "https://github.com/chenyu50/arch2026-progs",
+      "pushed_at": "2026-11-12T08:01:18Z",
+      "has_updates": true
+    },
+    {
+      "owner": "ChenYuHsuan0719",
+      "repository": "ChenYuHsuan0719/arch2026-progs",
+      "url": "https://github.com/ChenYuHsuan0719/arch2026-progs",
+      "pushed_at": "2026-11-13T07:19:07Z",
+      "has_updates": true
+    },
+    {
+      "owner": "chiencheng12",
+      "repository": "chiencheng12/arch2026-progs",
+      "url": "https://github.com/chiencheng12/arch2026-progs",
+      "pushed_at": "2026-11-11T07:53:59Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Chihhhs",
+      "repository": "Chihhhs/arch2026-progs",
+      "url": "https://github.com/Chihhhs/arch2026-progs",
+      "pushed_at": "2026-11-16T15:12:48Z",
+      "has_updates": true
+    },
+    {
+      "owner": "CJChuangx",
+      "repository": "CJChuangx/arch2026-progs",
+      "url": "https://github.com/CJChuangx/arch2026-progs",
+      "pushed_at": "2026-11-16T20:41:10Z",
+      "has_updates": true
+    },
+    {
+      "owner": "codin-noob",
+      "repository": "codin-noob/arch2026-progs",
+      "url": "https://github.com/codin-noob/arch2026-progs",
+      "pushed_at": "2026-11-14T18:58:03Z",
+      "has_updates": true
+    },
+    {
+      "owner": "creeper94666",
+      "repository": "creeper94666/arch2026-progs",
+      "url": "https://github.com/creeper94666/arch2026-progs",
+      "pushed_at": "2026-11-12T17:51:09Z",
+      "has_updates": true
+    },
+    {
+      "owner": "d97223203920118",
+      "repository": "d97223203920118/arch2026-progs",
+      "url": "https://github.com/d97223203920118/arch2026-progs",
+      "pushed_at": "2026-11-10T14:32:07Z",
+      "has_updates": true
+    },
+    {
+      "owner": "da267388",
+      "repository": "da267388/arch2026-progs",
+      "url": "https://github.com/da267388/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "ddc0330",
+      "repository": "ddc0330/arch2026-progs",
+      "url": "https://github.com/ddc0330/arch2026-progs",
+      "pushed_at": "2026-11-09T11:44:24Z",
+      "has_updates": true
+    },
+    {
+      "owner": "DennisLee03",
+      "repository": "DennisLee03/arch2026-progs",
+      "url": "https://github.com/DennisLee03/arch2026-progs",
+      "pushed_at": "2026-11-14T17:39:03Z",
+      "has_updates": true
+    },
+    {
+      "owner": "dges5202",
+      "repository": "dges5202/arch2026-progs",
+      "url": "https://github.com/dges5202/arch2026-progs",
+      "pushed_at": "2026-11-15T19:41:28Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Doeshen",
+      "repository": "Doeshen/arch2026-hw2",
+      "url": "https://github.com/Doeshen/arch2026-hw2",
+      "pushed_at": "2026-11-16T07:34:34Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Eason0111",
+      "repository": "Eason0111/arch2026-progs",
+      "url": "https://github.com/Eason0111/arch2026-progs",
+      "pushed_at": "2026-11-11T13:45:19Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Edison1019",
+      "repository": "Edison1019/arch2026-progs",
+      "url": "https://github.com/Edison1019/arch2026-progs",
+      "pushed_at": "2026-11-13T02:04:21Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Ericchenbang",
+      "repository": "Ericchenbang/arch2026-progs",
+      "url": "https://github.com/Ericchenbang/arch2026-progs",
+      "pushed_at": "2026-11-15T16:27:58Z",
+      "has_updates": true
+    },
+    {
+      "owner": "EricHuang0302",
+      "repository": "EricHuang0302/arch2026-progs",
+      "url": "https://github.com/EricHuang0302/arch2026-progs",
+      "pushed_at": "2026-11-12T16:09:31Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Evan-1212",
+      "repository": "Evan-1212/arch2026-progs",
+      "url": "https://github.com/Evan-1212/arch2026-progs",
+      "pushed_at": "2026-11-16T11:28:34Z",
+      "has_updates": true
+    },
+    {
+      "owner": "fabcd131253",
+      "repository": "fabcd131253/arch2026-progs",
+      "url": "https://github.com/fabcd131253/arch2026-progs",
+      "pushed_at": "2026-11-12T09:11:50Z",
+      "has_updates": true
+    },
+    {
+      "owner": "ggyy0822",
+      "repository": "ggyy0822/arch2026-progs",
+      "url": "https://github.com/ggyy0822/arch2026-progs",
+      "pushed_at": "2026-11-15T09:56:15Z",
+      "has_updates": true
+    },
+    {
+      "owner": "gina910422",
+      "repository": "gina910422/arch2026-progs",
+      "url": "https://github.com/gina910422/arch2026-progs",
+      "pushed_at": "2026-11-15T07:52:09Z",
+      "has_updates": true
+    },
+    {
+      "owner": "gy0719",
+      "repository": "gy0719/arch2026-progs",
+      "url": "https://github.com/gy0719/arch2026-progs",
+      "pushed_at": "2026-11-08T08:17:14Z",
+      "has_updates": true
+    },
+    {
+      "owner": "hankliuliu",
+      "repository": "hankliuliu/arch2026-progs",
+      "url": "https://github.com/hankliuliu/arch2026-progs",
+      "pushed_at": "2026-11-16T10:52:46Z",
+      "has_updates": true
+    },
+    {
+      "owner": "hcscnhu0110",
+      "repository": "hcscnhu0110/arch2026-progs",
+      "url": "https://github.com/hcscnhu0110/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "HellHBBD",
+      "repository": "HellHBBD/arch2026-progs",
+      "url": "https://github.com/HellHBBD/arch2026-progs",
+      "pushed_at": "2026-11-11T14:06:27Z",
+      "has_updates": true
+    },
+    {
+      "owner": "henrylee1003",
+      "repository": "henrylee1003/arch2026-progs",
+      "url": "https://github.com/henrylee1003/arch2026-progs",
+      "pushed_at": "2026-11-13T08:02:42Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Hoyenting",
+      "repository": "Hoyenting/arch2026-progs",
+      "url": "https://github.com/Hoyenting/arch2026-progs",
+      "pushed_at": "2026-11-12T08:07:28Z",
+      "has_updates": true
+    },
+    {
+      "owner": "ilian5210",
+      "repository": "ilian5210/arch2026-progs",
+      "url": "https://github.com/ilian5210/arch2026-progs",
+      "pushed_at": "2026-11-10T07:41:19Z",
+      "has_updates": true
+    },
+    {
+      "owner": "illdoCc",
+      "repository": "illdoCc/arch2026-progs",
+      "url": "https://github.com/illdoCc/arch2026-progs",
+      "pushed_at": "2026-11-14T09:35:52Z",
+      "has_updates": true
+    },
+    {
+      "owner": "ivan125126",
+      "repository": "ivan125126/arch2026-progs",
+      "url": "https://github.com/ivan125126/arch2026-progs",
+      "pushed_at": "2026-10-31T08:02:27Z",
+      "has_updates": true
+    },
+    {
+      "owner": "JackChang92318",
+      "repository": "JackChang92318/arch2026-progs",
+      "url": "https://github.com/JackChang92318/arch2026-progs",
+      "pushed_at": "2026-11-16T05:57:33Z",
+      "has_updates": true
+    },
+    {
+      "owner": "jeremylu0830",
+      "repository": "jeremylu0830/arch2026-progs",
+      "url": "https://github.com/jeremylu0830/arch2026-progs",
+      "pushed_at": "2026-11-16T09:04:42Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Jerry-Chiang-23",
+      "repository": "Jerry-Chiang-23/arch2026-progs",
+      "url": "https://github.com/Jerry-Chiang-23/arch2026-progs",
+      "pushed_at": "2026-11-16T14:30:50Z",
+      "has_updates": true
+    },
+    {
+      "owner": "jkjkjoock2",
+      "repository": "jkjkjoock2/arch2026-progs",
+      "url": "https://github.com/jkjkjoock2/arch2026-progs",
+      "pushed_at": "2026-11-16T14:12:07Z",
+      "has_updates": true
+    },
+    {
+      "owner": "joejoe0613",
+      "repository": "joejoe0613/arch2026-progs",
+      "url": "https://github.com/joejoe0613/arch2026-progs",
+      "pushed_at": "2026-11-06T07:09:04Z",
+      "has_updates": true
+    },
+    {
+      "owner": "karen9330",
+      "repository": "karen9330/arch2026-progs",
+      "url": "https://github.com/karen9330/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "kevin20031015",
+      "repository": "kevin20031015/arch2026-progs",
+      "url": "https://github.com/kevin20031015/arch2026-progs",
+      "pushed_at": "2026-11-10T02:51:20Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Kevin526-cmd",
+      "repository": "Kevin526-cmd/arch2026-progs",
+      "url": "https://github.com/Kevin526-cmd/arch2026-progs",
+      "pushed_at": "2026-11-11T09:11:17Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Leo1180401",
+      "repository": "Leo1180401/arch2026-progs",
+      "url": "https://github.com/Leo1180401/arch2026-progs",
+      "pushed_at": "2026-11-16T15:17:36Z",
+      "has_updates": true
+    },
+    {
+      "owner": "mato8q",
+      "repository": "mato8q/arch2026-progs",
+      "url": "https://github.com/mato8q/arch2026-progs",
+      "pushed_at": "2026-11-16T15:30:00Z",
+      "has_updates": true
+    },
+    {
+      "owner": "matthiola0",
+      "repository": "matthiola0/arch2026-progs",
+      "url": "https://github.com/matthiola0/arch2026-progs",
+      "pushed_at": "2026-11-03T14:41:49Z",
+      "has_updates": true
+    },
+    {
+      "owner": "melonpuff",
+      "repository": "melonpuff/arch2026-progs",
+      "url": "https://github.com/melonpuff/arch2026-progs",
+      "pushed_at": "2026-11-16T16:03:36Z",
+      "has_updates": true
+    },
+    {
+      "owner": "moon-jam",
+      "repository": "moon-jam/arch2026-progs",
+      "url": "https://github.com/moon-jam/arch2026-progs",
+      "pushed_at": "2026-11-16T16:18:31Z",
+      "has_updates": true
+    },
+    {
+      "owner": "N26151902",
+      "repository": "N26151902/arch2026-progs",
+      "url": "https://github.com/N26151902/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "n26151952",
+      "repository": "n26151952/arch2026-progs",
+      "url": "https://github.com/n26151952/arch2026-progs",
+      "pushed_at": "2026-11-16T16:31:50Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Nomask-CHY",
+      "repository": "Nomask-CHY/arch2026-progs",
+      "url": "https://github.com/Nomask-CHY/arch2026-progs",
+      "pushed_at": "2026-11-16T08:27:11Z",
+      "has_updates": true
+    },
+    {
+      "owner": "NutNut17",
+      "repository": "NutNut17/arch2026-progs",
+      "url": "https://github.com/NutNut17/arch2026-progs",
+      "pushed_at": "2026-11-14T13:04:12Z",
+      "has_updates": true
+    },
+    {
+      "owner": "OdenBlack",
+      "repository": "OdenBlack/arch2026-progs",
+      "url": "https://github.com/OdenBlack/arch2026-progs",
+      "pushed_at": "2026-11-15T07:38:09Z",
+      "has_updates": true
+    },
+    {
+      "owner": "p76151262",
+      "repository": "p76151262/arch2026-progs",
+      "url": "https://github.com/p76151262/arch2026-progs",
+      "pushed_at": "2026-11-15T13:19:25Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Patriciaath999",
+      "repository": "Patriciaath999/arch2026-progs",
+      "url": "https://github.com/Patriciaath999/arch2026-progs",
+      "pushed_at": "2026-11-15T17:33:00Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Pei-Cheng-Yu",
+      "repository": "Pei-Cheng-Yu/arch2026-progs",
+      "url": "https://github.com/Pei-Cheng-Yu/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "PeteChiang1211",
+      "repository": "PeteChiang1211/arch2026-progs",
+      "url": "https://github.com/PeteChiang1211/arch2026-progs",
+      "pushed_at": "2026-11-15T08:00:36Z",
+      "has_updates": true
+    },
+    {
+      "owner": "PinkNekoFist",
+      "repository": "PinkNekoFist/arch2026-progs",
+      "url": "https://github.com/PinkNekoFist/arch2026-progs",
+      "pushed_at": "2026-11-16T14:36:11Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Ray0116",
+      "repository": "Ray0116/arch2026-progs",
+      "url": "https://github.com/Ray0116/arch2026-progs",
+      "pushed_at": "2026-11-14T11:08:40Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Ray891220",
+      "repository": "Ray891220/arch2026-progs",
+      "url": "https://github.com/Ray891220/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "reinaldoyang",
+      "repository": "reinaldoyang/arch2026-progs",
+      "url": "https://github.com/reinaldoyang/arch2026-progs",
+      "pushed_at": "2026-11-11T14:23:39Z",
+      "has_updates": true
+    },
+    {
+      "owner": "richard81115",
+      "repository": "richard81115/arch2026-progs",
+      "url": "https://github.com/richard81115/arch2026-progs",
+      "pushed_at": "2026-11-13T15:48:03Z",
+      "has_updates": true
+    },
+    {
+      "owner": "roger8877",
+      "repository": "roger8877/arch2026-progs",
+      "url": "https://github.com/roger8877/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "Rohitvgupta15",
+      "repository": "Rohitvgupta15/arch2026-progs",
+      "url": "https://github.com/Rohitvgupta15/arch2026-progs",
+      "pushed_at": "2026-11-16T17:17:40Z",
+      "has_updates": true
+    },
+    {
+      "owner": "roywatermelon11370",
+      "repository": "roywatermelon11370/arch2026-progs",
+      "url": "https://github.com/roywatermelon11370/arch2026-progs",
+      "pushed_at": "2026-11-14T07:32:31Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Sam7202",
+      "repository": "Sam7202/arch2026-progs",
+      "url": "https://github.com/Sam7202/arch2026-progs",
+      "pushed_at": "2026-11-16T04:19:39Z",
+      "has_updates": true
+    },
+    {
+      "owner": "shiannnn",
+      "repository": "shiannnn/arch2026-progs",
+      "url": "https://github.com/shiannnn/arch2026-progs",
+      "pushed_at": "2026-11-14T04:14:44Z",
+      "has_updates": true
+    },
+    {
+      "owner": "SpC242",
+      "repository": "SpC242/arch2026-progs",
+      "url": "https://github.com/SpC242/arch2026-progs",
+      "pushed_at": "2026-11-16T11:39:20Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Suzu1Dev",
+      "repository": "Suzu1Dev/arch2026-progs",
+      "url": "https://github.com/Suzu1Dev/arch2026-progs",
+      "pushed_at": "2026-11-10T06:30:28Z",
+      "has_updates": true
+    },
+    {
+      "owner": "todoroki0910",
+      "repository": "todoroki0910/arch2026-progs",
+      "url": "https://github.com/todoroki0910/arch2026-progs",
+      "pushed_at": "2026-11-16T15:25:12Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Urdan0117",
+      "repository": "Urdan0117/arch2026-progs",
+      "url": "https://github.com/Urdan0117/arch2026-progs",
+      "pushed_at": "2026-11-16T13:35:36Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Vickyy2525",
+      "repository": "Vickyy2525/arch2026-progs",
+      "url": "https://github.com/Vickyy2525/arch2026-progs",
+      "pushed_at": "2026-11-11T17:28:00Z",
+      "has_updates": true
+    },
+    {
+      "owner": "W3iii",
+      "repository": "W3iii/arch2026-progs",
+      "url": "https://github.com/W3iii/arch2026-progs",
+      "pushed_at": "2026-11-14T08:18:32Z",
+      "has_updates": true
+    },
+    {
+      "owner": "weiso131",
+      "repository": "weiso131/arch2026-progs",
+      "url": "https://github.com/weiso131/arch2026-progs",
+      "pushed_at": "2026-11-16T06:19:09Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Wennm0110",
+      "repository": "Wennm0110/arch2026-progs",
+      "url": "https://github.com/Wennm0110/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "wtzeng1203",
+      "repository": "wtzeng1203/arch2026-progs",
+      "url": "https://github.com/wtzeng1203/arch2026-progs",
+      "pushed_at": "2026-11-16T03:13:35Z",
+      "has_updates": true
+    },
+    {
+      "owner": "Wu-1127",
+      "repository": "Wu-1127/arch2026-progs",
+      "url": "https://github.com/Wu-1127/arch2026-progs",
+      "pushed_at": "2026-11-10T09:15:35Z",
+      "has_updates": true
+    },
+    {
+      "owner": "x29740736x",
+      "repository": "x29740736x/arch2026-progs",
+      "url": "https://github.com/x29740736x/arch2026-progs",
+      "pushed_at": "2026-11-16T04:58:27Z",
+      "has_updates": true
+    },
+    {
+      "owner": "xalestar",
+      "repository": "xalestar/arch2026-progs",
+      "url": "https://github.com/xalestar/arch2026-progs",
+      "pushed_at": "2026-11-16T07:37:48Z",
+      "has_updates": true
+    },
+    {
+      "owner": "yang94080-cloud",
+      "repository": "yang94080-cloud/arch2026-progs",
+      "url": "https://github.com/yang94080-cloud/arch2026-progs",
+      "pushed_at": "2026-11-12T03:49:39Z",
+      "has_updates": true
+    },
+    {
+      "owner": "yc518suray",
+      "repository": "yc518suray/arch2026-progs",
+      "url": "https://github.com/yc518suray/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "yhsindev",
+      "repository": "yhsindev/arch2026-progs",
+      "url": "https://github.com/yhsindev/arch2026-progs",
+      "pushed_at": "2026-11-08T07:30:36Z",
+      "has_updates": true
+    },
+    {
+      "owner": "yisyuantsai",
+      "repository": "yisyuantsai/arch2026-progs",
+      "url": "https://github.com/yisyuantsai/arch2026-progs",
+      "pushed_at": "2026-10-30T14:52:52Z",
+      "has_updates": false
+    },
+    {
+      "owner": "yoruStarfish",
+      "repository": "yoruStarfish/arch2026-progs",
+      "url": "https://github.com/yoruStarfish/arch2026-progs",
+      "pushed_at": "2026-11-10T12:18:47Z",
+      "has_updates": true
+    },
+    {
+      "owner": "yukuan0722",
+      "repository": "yukuan0722/arch2026-progs",
+      "url": "https://github.com/yukuan0722/arch2026-progs",
+      "pushed_at": "2026-11-16T10:00:04Z",
+      "has_updates": true
+    },
+    {
+      "owner": "zzzheng212",
+      "repository": "zzzheng212/arch2026-progs",
+      "url": "https://github.com/zzzheng212/arch2026-progs",
+      "pushed_at": "2026-11-14T17:29:37Z",
+      "has_updates": true
+    }
+  ],
+  "upstream_sha": "fd2d7c17db223807c342e3f210c769d23d1865b1"
+}
