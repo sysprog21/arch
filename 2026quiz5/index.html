@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>From NAND to RISC-V</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="map" class="screen"></div>
+
+    <div id="stage" class="screen" hidden>
+      <header class="stage-bar">
+        <button id="back">&lt; Index</button>
+        <div class="cell grow"><small>Drawing</small><b><span id="st-num"></span> <span id="st-title"></span></b></div>
+        <div class="cell"><small>NAND</small><b id="nc">0</b></div>
+        <div class="cell"><small>Time</small><b id="timer">0:00</b></div>
+      </header>
+
+      <div class="stage-cols">
+        <aside class="brief">
+          <h3>Specification</h3>
+          <p id="goal" class="goal"></p>
+          <h3>Notes</h3>
+          <p id="story" class="story"></p>
+          <div id="spec-ref" class="ref"></div>
+          <div id="hints"></div>
+          <div id="practice-note" class="practice-note" hidden>Practice exercise · Reference answer provided · 3 points</div>
+          <button id="immgen-guide-button" hidden>Show reference answer</button>
+          <button id="logic-example" hidden>Show worked example</button>
+          <div id="parts-ref" class="ref"></div>
+          <details id="howto">
+            <summary>Controls</summary>
+            <ul>
+              <li>Click a part, or drag it onto the sheet, to place it.</li>
+              <li>Drag from terminal to terminal to wire.</li>
+              <li>Click an input pin to toggle 0 / 1.</li>
+              <li>Select a part or wire, then DELETE. CTRL/CMD+Z to undo.</li>
+              <li>Zoom with wheel, ZOOM +/-, + / - keys or double-click; 0 or FIT resets. Drag the empty sheet to pan.</li>
+              <li>Drag the line beside a panel to resize it; double-click it to reset.</li>
+            </ul>
+          </details>
+        </aside>
+        <div class="pane-handle" data-side="left" role="separator" aria-orientation="vertical" tabindex="0"></div>
+
+        <main class="bench">
+          <div class="toolbar">
+            <div id="palette" class="palette"></div>
+            <div class="tools">
+              <button id="open-tour">How to play</button>
+              <button id="simplify-starter" hidden>Use simplified starter</button>
+              <button id="view-3d" aria-pressed="false">3D view</button>
+              <button id="tool-zoom-out">Zoom −</button>
+              <button id="tool-zoom-in">Zoom +</button>
+              <button id="tool-fit">Fit</button>
+              <button id="tool-del">Delete</button>
+              <button id="tool-undo">Undo</button>
+              <button id="tool-clear">Clear</button>
+            </div>
+          </div>
+          <div id="scaffold-controls" class="scaffold-controls" hidden><span><strong id="scaffold-summary"></strong><small id="scaffold-instruction"></small><small id="scaffold-explanation">Prepared reference-based circuit; your previous sheet is unchanged. Tests check your connections.</small></span><div class="scaffold-actions"><button id="scaffold-prev" type="button">Previous input</button><button id="scaffold-next" type="button">Next input</button><button id="scaffold-toggle" type="button" aria-pressed="true">Show full circuit</button></div></div>
+          <div id="starter-choice" class="starter-choice" hidden>
+            <div><strong id="choice-title"></strong><span id="choice-text"></span></div>
+            <div id="choice-actions" class="starter-choice-actions" role="group"></div>
+          </div>
+          <div class="board-wrap">
+            <div id="three-view" hidden aria-label="3D circuit visualization"></div>
+            <div id="view-3d-legend" class="view-3d-legend" hidden>
+              <span><i class="legend-input"></i>Input</span><span><i class="legend-part"></i>Part</span><span><i class="legend-output"></i>Output</span><span class="legend-help">Drag to orbit · Scroll to zoom</span>
+            </div>
+            <svg id="board" preserveAspectRatio="xMidYMid meet"></svg>
+            <div id="part-info" class="part-info" hidden></div>
+          </div>
+          <div id="status" class="status"></div>
+        </main>
+        <div class="pane-handle" data-side="right" role="separator" aria-orientation="vertical" tabindex="0"></div>
+
+        <aside class="check">
+          <div id="listing-box" class="listing-box" hidden>
+            <div class="listing-head">
+              <h3 id="listing-title">Program listing</h3>
+              <div id="prog-switch" class="prog-switch" role="group" aria-label="Program" hidden><small>Program</small><button data-view="prog">Test</button><button data-view="demo">Demo</button></div>
+            </div>
+            <div id="listing" class="listing"><table></table></div>
+          </div>
+          <h3 id="test-title">Truth table</h3>
+          <div class="table-wrap"><table id="table"></table></div>
+          <div id="serial" class="serial" hidden>
+            <h3>Serial console</h3>
+            <pre id="console" class="console" aria-live="polite"></pre>
+            <p id="serial-status" class="serial-status"></p>
+          </div>
+          <div id="demo-status" class="progress" hidden></div>
+          <div id="progress" class="progress"></div>
+          <button id="submit" class="primary" disabled></button>
+          <button id="demo" hidden>Run FizzBuzz</button>
+          <p id="demo-note" class="progress" hidden></p>
+        </aside>
+      </div>
+    </div>
+
+    <dialog id="tour" aria-labelledby="tour-title" aria-describedby="tour-description tour-rationale">
+      <div class="tour-header"><span>Workbench introduction</span><button type="button" data-tour="close" aria-label="Close introduction">Close</button></div>
+      <div class="tour-scene" data-scene="place" aria-hidden="true">
+        <div class="tour-palette">Parts <span>NAND</span></div>
+        <div class="tour-board"><span class="tour-pin tour-input">IN <b>0</b></span><span class="tour-part">Part</span><span class="tour-pin tour-output">Out</span><svg viewBox="0 0 400 160" preserveAspectRatio="none"><path class="tour-wire" d="M 100 80 H 150" /></svg><span class="tour-pointer">↖</span></div>
+        <div class="tour-test"><span>Test ROWS</span><div>Input &nbsp; OUTPUT</div><div>0 &nbsp;&nbsp;&nbsp;&nbsp; —</div><div class="tour-row">1 &nbsp;&nbsp;&nbsp;&nbsp; —</div><span class="tour-verify">Verify</span></div>
+      </div>
+      <div class="quiz-tour-scene immgen-connections" hidden aria-label="6-1 reference wiring"></div>
+      <div class="tour-copy" aria-live="polite" aria-atomic="true"><div class="tour-progress-line"><p id="tour-progress"></p><span id="tour-playback-status">Paused</span><span class="tour-timeline" aria-hidden="true"><span class="tour-timeline-fill"></span></span></div><h2 id="tour-title"></h2><p id="tour-description"></p><p class="tour-rationale"><b>Why it matters</b> <span id="tour-rationale"></span></p></div>
+      <div class="tour-actions"><button type="button" data-tour="previous">Previous</button><button type="button" data-tour="play" aria-label="Play or pause the introduction">Play</button><button type="button" data-tour="next">Next</button><button type="button" class="primary" data-tour="close">Start building</button></div>
+    </dialog>
+    <dialog id="example" aria-labelledby="example-title" aria-describedby="example-caption">
+      <div class="tour-header"><span>Logic gates</span><button type="button" data-example="close">Close</button></div>
+      <h2 id="example-title"></h2>
+      <svg class="example-diagram" role="img" aria-label="Circuit diagram built one gate at a time"></svg>
+      <p id="example-progress"></p><p id="example-caption" aria-live="polite"></p>
+      <div class="tour-actions"><button type="button" data-example="previous">Previous</button><button type="button" data-example="play">Play</button><button type="button" data-example="next">Next</button></div>
+    </dialog>
+    <dialog id="immgen-guide" aria-labelledby="immgen-title" aria-describedby="immgen-description">
+      <div class="tour-header"><span>6-1 · Practice reference</span><button type="button" data-immgen="close">Close</button></div>
+      <h2 id="immgen-title">Immediate Generator</h2>
+      <p>Each MUX32 chooses <b>a</b> when sel is 0, or <b>b</b> when sel is 1. Connect the indicated source to each input.</p>
+      <div id="immgen-connections" class="immgen-connections"></div>
+      <p id="immgen-progress"></p><p id="immgen-description" aria-live="polite"></p>
+      <p class="immgen-detail">When s, b, u, and j are all 0, I is selected. The exercise tests at most one active select line.</p>
+      <div class="tour-actions"><button type="button" data-immgen="previous">Previous</button><button type="button" data-immgen="next">Next</button></div>
+    </dialog>
+    <div id="modal" hidden></div>
+    <script type="module" src="app-K74QNYL2.js"></script>
+  </body>
+</html>
