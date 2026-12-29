@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Test</title>
+<style>
+html,body{margin:0;height:100%;background:#121936;color:#fff3d6;
+ font-family:Georgia,serif;overflow:hidden}
+#s{position:absolute;left:0;top:0;width:1280px;height:720px;
+ transform-origin:0 0}
+h1{position:absolute;left:48px;top:28px;margin:0;font-size:34px;
+ color:#ffd84a}
+#card{position:absolute;left:48px;top:120px;width:560px;font-size:30px;
+ line-height:1.45}
+code{font:26px Menlo,monospace;color:#ff7fb0}
+#lanes{position:absolute;left:660px;top:96px;display:flex;
+ flex-direction:column;gap:30px}
+.lane{width:570px}
+.b{fill:#1a2050;stroke:#ff7eb6;stroke-width:2;transition:fill .4s}
+.b.on{fill:#3a2a6a;stroke:#ffd84a;stroke-width:4}
+.lane text{fill:#fff3d6;font:19px Georgia,serif}
+.ar{fill:none;stroke:#ff7eb6;stroke-width:3}
+#cap{position:absolute;left:660px;top:680px;font-size:16px;color:#aab}
+#bar{position:absolute;left:0;bottom:0;height:6px;background:#ff7eb6}
+#n{position:absolute;right:24px;top:30px;font-size:18px;color:#aab}
+</style></head><body>
+<div id="s"><h1>Problem D: Semaphores and the Cost of Spinning</h1><div id="n"></div>
+<div id="card"></div><div id="lanes"><svg viewBox="0 0 532 210" class="lane" id="l0"><rect class="b" data-k="0" x="6" y="6" width="520" height="46" rx="12"/><text x="266" y="36" text-anchor="middle">test-and-set: amoswap every turn</text><path class="ar" d="M266 56 v12 m-7 -7 l7 7 l7 -7"/><rect class="b" data-k="1" x="6" y="74" width="520" height="46" rx="12"/><text x="266" y="104" text-anchor="middle">needs the line in M</text><path class="ar" d="M266 124 v12 m-7 -7 l7 7 l7 -7"/><rect class="b" data-k="2" x="6" y="142" width="520" height="46" rx="12"/><text x="266" y="172" text-anchor="middle">invalidates every other copy</text></svg><svg viewBox="0 0 532 210" class="lane" id="l1"><rect class="b" data-k="0" x="6" y="6" width="520" height="46" rx="12"/><text x="266" y="36" text-anchor="middle">test-and-test-and-set: lw first</text><path class="ar" d="M266 56 v12 m-7 -7 l7 7 l7 -7"/><rect class="b" data-k="1" x="6" y="74" width="520" height="46" rx="12"/><text x="266" y="104" text-anchor="middle">hits on its own S copy</text><path class="ar" d="M266 124 v12 m-7 -7 l7 7 l7 -7"/><rect class="b" data-k="2" x="6" y="142" width="520" height="46" rx="12"/><text x="266" y="172" text-anchor="middle">atomic only when the word looks free</text></svg></div>
+<div id="cap">Illustration only</div><div id="bar"></div></div>
+<script>
+const C=["Part 1, slots <code>N</code> = <code>z</code>, producers <code>P</code> = <code>x</code>, each sends one item.", "Part 2, <code>P</code> = <code>x - 2</code> waiters take strict turns for <code>R</code> = <code>x + z</code> rounds."],T=6*1000,S=document.getElementById("s");
+const L=[...document.querySelectorAll(".lane")];
+let t0=performance.now(),off=0,paused=false;
+function fit(){const k=Math.min(innerWidth/1280,innerHeight/720);
+ S.style.transform="scale("+k+")";
+ S.style.left=(innerWidth-1280*k)/2+"px";
+ S.style.top=(innerHeight-720*k)/2+"px"}
+addEventListener("resize",fit);fit();
+function tick(now){
+ if(!paused)off=now-t0;
+ const tot=C.length*T,u=off%tot,i=Math.floor(u/T);
+ document.getElementById("card").innerHTML=C[i];
+ document.getElementById("n").textContent=(i+1)+" / "+C.length;
+ document.getElementById("bar").style.width=(u%T)/T*100+"%";
+ const k=Math.floor((u%T)/T*3);
+ L.forEach(l=>l.querySelectorAll(".b").forEach(b=>
+  b.classList.toggle("on",+b.dataset.k===k)));
+ requestAnimationFrame(tick)}
+function toggle(){if(paused)t0=performance.now()-off;paused=!paused}
+addEventListener("click",toggle);
+addEventListener("keydown",e=>{if(e.code==="Space"){e.preventDefault();
+ toggle()}});
+requestAnimationFrame(tick);
+</script></body></html>
